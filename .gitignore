@@ -1,0 +1,19 @@
+# 编译生成的文件
+build/
+sdkconfig
+sdkconfig.old
+
+# 编辑器文件
+.vscode/
+.idea/
+.cache/
+*.swp
+*.swo
+
+# 二进制文件
+*.bin
+*.elf
+*.map
+
+# 日志文件
+*.log
